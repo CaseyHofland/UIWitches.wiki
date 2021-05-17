@@ -1,2 +1,2 @@
 * [Home](Home)
-    * This is a new page
+    * [Bla bloe bla](This is a new page)
