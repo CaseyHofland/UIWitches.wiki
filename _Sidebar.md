@@ -1,2 +1,2 @@
-* Home
-    * This is a test page
+* [Home](Home)
+    * This is a new page
