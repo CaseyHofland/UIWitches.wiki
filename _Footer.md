@@ -1,0 +1,1 @@
+[Home](Home) | [About](This-is-a-new-page) | Licensed under the MIT license.
