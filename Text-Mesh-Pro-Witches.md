@@ -20,7 +20,7 @@ public class DoubleDropdownSpell: IDropdownSpell, ITMP_DropdownSpell
     public int GetValue() {} // Same for both interfaces
     public void ResetUI(Dropdown dropdown) {}
     public void ResetUI(TMP_Dropdown tmp_Dropdown) {}
-    public void ValueChanged(int dropdownIndex) {} // Same for both interfaces
+    public void OnValueChanged(int dropdownIndex) {} // Same for both interfaces
 }
 ```
 
@@ -35,7 +35,7 @@ public class DoubleDropdownSpell: IDropdownSpell
 {
     public int GetValue() {}
     public void ResetUI(Dropdown dropdown) {}
-    public void ValueChanged(int dropdownIndex) {}
+    public void OnValueChanged(int dropdownIndex) {}
 }
 ```
 
