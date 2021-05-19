@@ -22,9 +22,11 @@ Follow the instructions in the [Unity Manual](https://docs.unity3d.com/Manual/up
 
 ### Requirements
 
-UI Witches requires [Unity UI](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html) to be installed.
-
 This version of the package is compatible with Unity 2020.1 and later.
+
+### Dependencies
+
+UI Witches is using [Unity UI 1.0.0](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html).
 
 ### Known issues and limitations
 
