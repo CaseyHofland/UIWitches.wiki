@@ -18,7 +18,7 @@ These all function pretty similar. If you write your own IToggleSpell to manipul
 
 ### Installation
 
-Follow the instructions in the [Unity Manual](https://docs.unity3d.com/Manual/upm-ui-giturl.html).
+Follow the [Installing from a Git URL](https://docs.unity3d.com/Manual/upm-ui-giturl.html) instructions in the Unity Manual.
 
 ### Requirements
 
