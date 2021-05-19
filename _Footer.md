@@ -1,1 +1,1 @@
-[Manual](Home) | [Scripting API]() | [Changelog](https://github.com/Casey-Hofland/UIWitches/blob/master/CHANGELOG.md) | [License](https://github.com/Casey-Hofland/UIWitches/blob/master/LICENSE.md)
+[Manual](Home) | Scripting API | [Changelog](https://github.com/Casey-Hofland/UIWitches/blob/master/CHANGELOG.md) | [License](https://github.com/Casey-Hofland/UIWitches/blob/master/LICENSE.md)
