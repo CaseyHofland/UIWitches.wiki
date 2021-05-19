@@ -1,1 +1,1 @@
-[Home](Home) | Licensed under the MIT license.
+[About](Home) | Licensed under the MIT license.
