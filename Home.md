@@ -4,13 +4,15 @@ UI Witches allows you to write reusable UI manipulation code and make it easy fo
 
 ## Witches & Spells 💫
 
-There are several witches and spells to know about:
-* The Button Witch for [Buttons](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Button.html), using IButtonSpells.
-* The Dropdown Witch for [Dropdowns](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Dropdown.html), using IDropdownSpells.
-* The Input Field Witch for [Input Fields](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-InputField.html), using IInputFieldSpells.
-* The Scrollbar Witch for [Scrollbars](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Scrollbar.html), using IScrollbarSpells.
-* The Slider Witch for [Sliders](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Slider.html), using ISliderSpells.
-* The Toggle Witch for [Toggles](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Toggle.html), using IToggleSpells.
+There are several witches and spells you can use:
+UI | Witch | Spell
+--- | --- | ---
+[Button](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Button.html)          | Button Witch      | IButtonSpell
+[Dropdown](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Dropdown.html)      | Dropdown Witch    | IDropdownSpell
+[Input Field](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-InputField.html) | Input Field Witch | IInputFieldSpell
+[Scrollbar](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Scrollbar.html)    | Scrollbar Witch   | IScrollbarSpell
+[Slider](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Slider.html)          | Slider Witch      | ISliderSpell
+[Toggle](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Toggle.html)          | Toggle Witch      | IToggleSpell
 
 These all function pretty similar. If you write your own IToggleSpell to manipulate a Toggle, then your Toggle Witches can select it.
 
