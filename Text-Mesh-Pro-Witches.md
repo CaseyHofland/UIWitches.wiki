@@ -3,8 +3,11 @@
 UI Witches has optional [Text Mesh Pro](https://docs.unity3d.com/Packages/com.unity.textmeshpro@3.0/manual/index.html) support. 
 
 If you have Text Mesh Pro installed, 2 additional witches and spell types will be added to your book of magic:
-* The Dropdown - TextMeshPro Witch for Dropdown - TextMeshPros, using ITMP_DropdownSpells.
-* The TextMeshPro - Input Field Witch for TextMeshPro - Input Fields, using ITMP_InputFieldSpells.
+
+UI | Witch | Spell
+--- | --- | ---
+Dropdown - TextMeshPro    | Dropdown - TextMeshPro Witch    | ITMP_DropdownSpell
+TextMeshPro - Input Field | TextMeshPro - Input Field Witch | ITMP_InputFieldSpell
 
 > Editors note: I'd like to apologize for the unconventional naming. The package tries to follow established rules as closely as possible and as such hands are tied when extending Text Mesh Pro, which doesn't adhere to [general guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions).
 
