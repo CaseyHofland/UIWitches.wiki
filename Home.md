@@ -14,7 +14,7 @@ UI | Witch | Spell
 [Slider](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Slider.html)          | Slider Witch      | ISliderSpell
 [Toggle](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/script-Toggle.html)          | Toggle Witch      | IToggleSpell
 
-These all function pretty similar. If you write your own IToggleSpell to manipulate a Toggle, then your Toggle Witches can select it.
+These all function pretty similar. If you write your own IToggleSpell to manipulate a Toggle, then your Toggle Witch can select it.
 
 ## Package details 📝
 
