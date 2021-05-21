@@ -17,9 +17,9 @@ Now, create a Toggle and add a Toggle Witch Component to it. The Toggle Witch ca
 
 ## Reusable Spells ✨
 
-Alright fine, our UI code is neatly ordered, but why does that matter? Well, I’m glad I pretended you asked:
+Our UI code is now neatly ordered, but why does that matter?
 
-Spells make UI code easily reusable, not only inside your game but across projects as well. A Spell like this:
+Spells make UI code reusable, not only inside your game but across projects. A Spell like this:
 ```csharp
 [Serializable]
 public class AudioParameterSpell : ISliderSpell
@@ -49,4 +49,4 @@ public class AudioParameterSpell : ISliderSpell
 
 Can be used to set e.g. the volume of an audio mixer and will never have to be rewritten.
 
-It is strongly recommended to write spells in this reusable manner. It encourages fast iteration, code reuse, and there is little lost when it doesn't work out. If you ever need a Slider to influence multiple settings (e.g. a difficulty slider), don't stack those settings in a single spell. Simply put multiple witches on the same Slider. No need to rewrite a singly monolithic spell, simply remove the one spell that is causing you trouble.
+It is strongly recommended to write spells in this reusable manner. It encourages fast iteration, code reuse, and there is little lost when it doesn't work out. If you ever need a Slider to influence multiple settings (e.g. a difficulty slider), don't stack those settings in a single spell. Simply put multiple witches on the same Slider. That way you don't need to rewrite a singly monolithic spell when only one of them is causing you trouble.
